@@ -1,3 +1,45 @@
 <resources>
-    <string name="app_name">Lab_4</string>
+    <string name="app_name">Санкт-Петербург</string>
+    
+    <!-- Навигация -->
+    <string name="nav_home">Главная</string>
+    <string name="nav_favorites">Избранное</string>
+    <string name="nav_about">О приложении</string>
+    <string name="nav_settings">Настройки</string>
+    
+    <!-- Категории -->
+    <string name="category_all">Все места</string>
+    <string name="category_cafes">Кофейни</string>
+    <string name="category_restaurants">Рестораны</string>
+    <string name="category_parks">Парки</string>
+    <string name="category_museums">Музеи</string>
+    <string name="category_shopping">Торговые центры</string>
+    
+    <!-- Экран деталей -->
+    <string name="detail_rating">Рейтинг</string>
+    <string name="detail_address">Адрес</string>
+    <string name="detail_about">О месте</string>
+    <string name="detail_favorite">В избранное</string>
+    <string name="detail_favorited">В избранном</string>
+    
+    <!-- Пустые состояния -->
+    <string name="empty_no_places">В этой категории пока нет мест</string>
+    <string name="empty_no_favorites">Нет избранных мест</string>
+    <string name="empty_favorites_hint">Добавляйте места в избранное, чтобы быстро находить их здесь</string>
+    
+    <!-- Настройки -->
+    <string name="settings_appearance">Внешний вид</string>
+    <string name="settings_dark_theme">Тёмная тема</string>
+    <string name="settings_color_scheme">Цветовая схема</string>
+    <string name="settings_notifications">Уведомления</string>
+    <string name="settings_about_app">О приложении</string>
+    <string name="settings_version">Версия приложения</string>
+    <string name="settings_licenses">Лицензии</string>
+    <string name="settings_reset">Сбросить настройки</string>
+    
+    <!-- Разное -->
+    <string name="menu_open">Открыть меню</string>
+    <string name="menu_close">Закрыть меню</string>
+    <string name="back">Назад</string>
+    <string name="loading">Загрузка…</string>
 </resources>
