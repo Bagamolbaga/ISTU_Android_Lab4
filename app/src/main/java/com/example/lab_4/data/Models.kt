@@ -1,7 +1,5 @@
 package com.example.lab_4.data
 
-import androidx.annotation.DrawableRes
-
 /**
  * Модель места/заведения в городе
  */
